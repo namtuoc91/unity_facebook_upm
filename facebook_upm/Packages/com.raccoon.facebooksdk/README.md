@@ -1,6 +1,6 @@
-# TripGlobal Facebook SDK (UPM)
+# Raccoon Facebook SDK (UPM)
 
-Facebook Unity SDK, đóng gói lại thành package Unity Package Manager (UPM) để add vào bất kỳ project Unity nào của TripGlobal mà không cần import lại `.unitypackage` thủ công.
+Facebook Unity SDK, đóng gói lại thành package Unity Package Manager (UPM) để add vào bất kỳ project Unity nào của Raccoon mà không cần import lại `.unitypackage` thủ công.
 
 Package này **tự chứa (self-contained)** toàn bộ Facebook Unity SDK (Plugins + SDK/Editor native iOS source + link.xml) và script `DisableBitcode.cs`. Package **không** bao gồm External Dependency Manager (EDM4U) — xem mục Prerequisites bên dưới.
 
@@ -18,13 +18,13 @@ Sau khi có EDM4U, nó sẽ tự đọc `Plugins/Editor/Dependencies.xml` trong 
 Trong project Unity đích, mở `Packages/manifest.json` và thêm:
 
 ```json
-"com.tripglobal.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Packages/com.tripglobal.facebooksdk"
+"com.raccoon.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Packages/com.raccoon.facebooksdk"
 ```
 
 Có thể ghim version bằng git tag, ví dụ `#v1.0.0`:
 
 ```json
-"com.tripglobal.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Packages/com.tripglobal.facebooksdk#v1.0.0"
+"com.raccoon.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Packages/com.raccoon.facebooksdk#v1.0.0"
 ```
 
 Hoặc dùng Package Manager UI: **Add package from git URL...** và paste URL ở trên.

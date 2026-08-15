@@ -1,7 +1,7 @@
 {
   "dependencies": {
-    "com.tripglobal.facebooksdk": {
-      "version": "file:com.tripglobal.facebooksdk",
+    "com.raccoon.facebooksdk": {
+      "version": "file:com.raccoon.facebooksdk",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}

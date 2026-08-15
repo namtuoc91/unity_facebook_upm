@@ -15,16 +15,16 @@ Sau khi có EDM4U, nó sẽ tự đọc `Plugins/Editor/Dependencies.xml` trong 
 
 ## Cài đặt vào project khác
 
-Trong project Unity đích, mở `Packages/manifest.json` và thêm:
+Cách khuyến nghị: dùng nhánh `release` (được `.github/workflows/release-package.yml` tự build — copy nguyên folder package này ra root của nhánh `release` mỗi khi có thay đổi ở `main`). Vì `package.json` nằm ngay root nhánh `release` nên không cần `?path=`:
 
 ```json
-"com.raccoon.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Packages/com.raccoon.facebooksdk"
+"com.raccoon.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git#release"
 ```
 
-Có thể ghim version bằng git tag, ví dụ `#v1.0.0`:
+Hoặc trỏ trực tiếp vào nhánh `main` (luôn lấy code mới nhất, không qua bước release):
 
 ```json
-"com.raccoon.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Packages/com.raccoon.facebooksdk#v1.0.0"
+"com.raccoon.facebooksdk": "https://github.com/namtuoc91/unity_facebook_upm.git?path=facebook_upm/Assets/com.raccoon.facebooksdk"
 ```
 
 Hoặc dùng Package Manager UI: **Add package from git URL...** và paste URL ở trên.
@@ -41,7 +41,6 @@ Hoặc dùng Package Manager UI: **Add package from git URL...** và paste URL �
 - `SDK/Editor/iOS/` — native iOS source được Facebook SDK inject vào Xcode project lúc build.
 - `Editor/DisableBitcode.cs` — post-build script tắt Bitcode cho target iOS (bắt buộc với các bản Facebook SDK/Xcode hiện tại).
 - `link.xml` — chống IL2CPP strip các assembly Facebook.
-- `Samples~/Examples` — scene/script ví dụ gốc của Facebook SDK (Mobile, Windows, CloudAndroid), import qua tab **Samples** trong Package Manager nếu cần tham khảo.
 
 ## Cập nhật version Facebook SDK
 

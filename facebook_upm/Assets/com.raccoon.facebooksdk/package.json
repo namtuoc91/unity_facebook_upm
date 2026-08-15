@@ -12,12 +12,5 @@
     "fb",
     "sdk",
     "social"
-  ],
-  "samples": [
-    {
-      "displayName": "Examples",
-      "description": "Official Facebook SDK example scenes and scripts (Mobile, Windows, CloudAndroid).",
-      "path": "Samples~/Examples"
-    }
   ]
 }

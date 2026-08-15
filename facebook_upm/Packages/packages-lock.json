@@ -1,11 +1,5 @@
 {
   "dependencies": {
-    "com.raccoon.facebooksdk": {
-      "version": "file:com.raccoon.facebooksdk",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {}
-    },
     "com.unity.2d.animation": {
       "version": "10.2.2",
       "depth": 1,

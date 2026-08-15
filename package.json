@@ -1,0 +1,16 @@
+{
+  "name": "com.raccoon.facebooksdk",
+  "version": "1.0.0",
+  "displayName": "Raccoon Facebook SDK",
+  "description": "Facebook Unity SDK repackaged as a UPM package so it can be added to any Raccoon Unity project via Package Manager. Bundles the official Facebook Unity SDK plugins (Android/iOS/Windows/Canvas) and the DisableBitcode iOS post-build fix. Requires External Dependency Manager (EDM4U) to be installed separately in the consuming project to resolve native Android/iOS dependencies declared in Plugins/Editor/Dependencies.xml.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Raccoon"
+  },
+  "keywords": [
+    "facebook",
+    "fb",
+    "sdk",
+    "social"
+  ]
+}
